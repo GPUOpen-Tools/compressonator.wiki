@@ -8,7 +8,7 @@ Welcome to the Compressonator wiki. You can find additional information in the s
 |---------------------|---------------------------------|--------------------|--------------------------------------|
 | [[assets/1.png]] | [[assets/2.png]] | [[assets/3.png]] | [[assets/4.png]] |
 | [[About Compressonator|About Compressonator]] | [[Getting started|Getting-Started]]     | [[Download|Download]] | [[Technical Documentation|Technical Documentation]]|
-| Introducing Compressonator |  | guide to use Compressonator | Detailed technical documentation|
+| Introducing Compressonator |  | Guide to use Compressonator | Detailed technical documentation|
 
 
 Reserved description.
