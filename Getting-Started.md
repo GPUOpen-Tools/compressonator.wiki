@@ -11,7 +11,6 @@ Process multiple compression, decompression and transcode of images with a singl
 Allow multiple processing interactions for a single source image
  
 * Inspect visually and analytically compression results.
-*  
 * Uses a single image viewer that supports a large number of compressed and uncompressed image formats.
   
 **Application Requirements**
