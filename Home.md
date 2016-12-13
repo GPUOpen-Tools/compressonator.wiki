@@ -4,14 +4,10 @@ Welcome to the Compressonator wiki. You can find additional information in the s
 
 ## Quick navigation
 
-| Overview            | Getting started             | Downloads          | Technical Documentation              |
+| Overview            | Guides             | Releases         | Documentation              |
 |---------------------|---------------------------------|--------------------|--------------------------------------|
 |  |   |   |   |
 | [[About Compressonator|About Compressonator]] | [[Getting started|Getting-Started]]     | [[Download|Download]] | [[Technical Documentation|Technical Documentation]]|
-| Introducing Compressonator |  | Guide to use Compressonator | Detailed technical documentation|
-
-
-Reserved description.
 
 ## Compressonator V2.4 features
 
@@ -46,7 +42,7 @@ Added check on valid ASTC user input block size (WxH) parameter
 Fixed ATC_RGB channel swizzle
 Fixed missing decompressed image output to TGA file (replaced Qt plugins with Compressonator's own TGA plugin)
 
-**Up Coming features for the V2.5**
+##Up Coming features for the V2.5
 * Compute based compression
 * Improved BC6H Codec
 * Enhanced Data Transcoding
