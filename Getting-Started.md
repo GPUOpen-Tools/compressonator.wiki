@@ -14,7 +14,7 @@ Allow multiple processing interactions for a single source image
 *  
 * Uses a single image viewer that supports a large number of compressed and uncompressed image formats.
   
-** Application Requirements **
+**Application Requirements**
   
 * Application was tested on Windows 7 and Windows 10 platform. 
 * For best performance, a multi core CPU system with the latest AMD Graphics card are required.
