@@ -4,12 +4,9 @@ This guide provides detailed information on the Compressonator GUI application. 
 Compressonator GUI features
 The GUI interacts with Compressonator SDK for texture compression and bit format conversions; it can compress a wide range of compression formats including ASTC, ATC, ATInN, BCn, ETCn, DXTn, swizzle DXTn formats.
  
-Supports conversion of textures with 32 bit fixed and float formats.
- 
-Process multiple compression, decompression and transcode of images with a single processing action.
- 
-Allow multiple processing interactions for a single source image
- 
+* Supports conversion of textures with 32 bit fixed and float formats.
+* Process multiple compression, decompression and transcode of images with a single processing action.
+* Allow multiple processing interactions for a single source image
 * Inspect visually and analytically compression results.
 * Uses a single image viewer that supports a large number of compressed and uncompressed image formats.
   
