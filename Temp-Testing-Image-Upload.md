@@ -1,1 +1,1 @@
-[[https://cloud.githubusercontent.com/assets/19152049/21193149/36937298-c1f9-11e6-8cbe-b3c53b5e9992.jpg|alt=compressonator]]
+[[assets/compressonator_process_window.jpg|alt=compressonator]]
