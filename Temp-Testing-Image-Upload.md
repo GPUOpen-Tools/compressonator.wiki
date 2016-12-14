@@ -1,1 +1,1 @@
-[[assets/compressonator_window.jpg|alt=compressonator]]
+[[assets/compressonator_window.jpg|alt=compressonator_win]]
