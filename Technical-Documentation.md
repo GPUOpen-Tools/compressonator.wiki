@@ -2,7 +2,7 @@
 ### Compressonator provides simplified API for Application Integration
 
 [[assets/compressonatorAPI.PNG]]
-
+<hr>
 ### Inner Workings of Compressonator SDK 
 
 [[assets/sdk_diagram.PNG]]
