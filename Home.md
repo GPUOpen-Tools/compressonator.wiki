@@ -1,5 +1,5 @@
 
-Welcome to the Compressonator wiki. You can find additional information in the sidebar on the right..
+Welcome to the Compressonator wiki. You can find additional information in the sidebar on the right.
 
 
 ## Quick navigation
