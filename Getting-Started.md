@@ -1,6 +1,6 @@
 ## Introduction
 
-This guide provides detailed information on the Compressonator GUI application. It lists the requirement needed for running the application and helps in installation, getting started with the tool, using the sample projects and finding specific topics of interest.
+This guide provides detailed information on the Compressonator application. It lists the requirement needed for running the application and helps in installation, getting started with the tool, using the sample projects and finding specific topics of interest.
 
 ### Compressonator GUI features
 
@@ -20,3 +20,9 @@ This guide provides detailed information on the Compressonator GUI application. 
   Installation
 * To install the application, download the executable file from release page to your system. Then, double click the executable to start the installation process and follow the on-screen instructions.
 * Run the application in Administrator mode, recommended that UAC be turned off.
+
+### Getting started (Using sample projects)
+
+This section shows you how to get started with the application using the sample projects that come with the installation. Note that you can also start by creating a new project and add your image files for compression. 
+
+1. From the start menu or desktop shortcut run the application   
