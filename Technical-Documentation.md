@@ -22,5 +22,5 @@
 
 ### The Compressonator also provides analysis process. Analysis data can be used to gather statistical information for resulting images. For example, the SSIM helps determine compression artifacts such as weighting on channles, image corruption and quality.
 
-[[assets/analysis_data.PNG]]
+[[assets/analysis_data.png]]
 <hr>
