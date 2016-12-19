@@ -7,4 +7,8 @@
 
 [[assets/sdk_diagram.PNG]]
 
+### Compressonator provides performance code optimizations, uses multiple techniques to obtain trade-off between Quality and Compression speeds.
+
+[[assets/quality_perf_sdk.PNG]]
+
 Still under construction...
