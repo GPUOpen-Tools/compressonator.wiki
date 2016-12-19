@@ -29,3 +29,35 @@ This section shows you how to get started with the application using the sample 
 2. You will see the following view
 
 [[assets/compressonator_window.jpg]]
+
+3. On the Welcome Page tab Window, click on “BC7_Compression”, the Project Explorer will change and show some sample images and settings
+
+[[assets/compressonator_project_explorer.jpg]]
+
+4. Click on Ruby.bmp file and you will see an Image View window show up on the right of the Project Explorer, tabbed with the Welcome Page window (as shown below).
+
+[[assets/compressonator_properties_view.jpg]]
+The Properties View will now display information on the selected image’s location, various sizes, dimensions, etc. 
+
+5. Now click on the right arrow next to the Ruby.bmp.
+[[assets/rubybmp.jpg]]
+This expands the view and you will see a clickable “Add destination settings …” line and a BC7 pre-compressed destination sample Ruby_1
+[[assets/ruby_1view.jpg]]
+
+6. Click on Ruby_1, and notice that the Properties View changed (as shown below) to indicate what settings has been preset for Ruby_1
+
+[[assets/compression_setting.jpg]]
+Ruby_1 is set to compress the original Ruby.bmp image using BC7 compression format, the expected quality of the resulting image is shown as default 0.05, this value ranges from 0 to 1. Note that lower quality value will have faster compression process with less amount of precision when compared to the original. On the other hand, higher quality value will slow down the compression process but produce better image quality.
+
+7. To start the compression, click on “Process” button, a Progress windows and an Output window appear.
+
+[[assets/compressonator_process_window.jpg]]
+
+8. When the compression process done, the Project Explorer will change to indicate the status of the resulting compressed Ruby_1 image with a small green (succeeded) or red circle (failed), and the Output window will indicate additional information on the succeeded or failed compression process.
+
+
+
+
+
+
+
