@@ -40,7 +40,7 @@ MipMap views is not supported in GPU based decompression
 * Fixed ATC_RGB channel swizzle
 * Fixed missing decompressed image output to TGA file (replaced Qt plugins with Compressonator's own TGA plugin)
 
-##Up Coming features for V2.5 release
+##Upcoming features for V2.5 release
 * Compute based compression
 * Improved BC6H Codec
 * Enhanced Data Transcoding
