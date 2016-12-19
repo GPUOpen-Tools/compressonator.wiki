@@ -34,7 +34,7 @@ This section shows you how to get started with the application using the sample 
 
 [[assets/compressonator_project_explorer.jpg]]
 
-4. Click on Ruby.bmp file and you will see an Image View window show up on the right of the Project Explorer, tabbed with the Welcome Page window (as shown below).
+4. Click on Ruby.bmp file and you will see an Image View window show up on the right of the Project Explorer, tabbed with the Welcome Page window (as shown below).<br>
 
 [[assets/compressonator_properties_view.jpg]]
 The Properties View will now display information on the selected image’s location, various sizes, dimensions, etc. 
@@ -44,7 +44,7 @@ The Properties View will now display information on the selected image’s locat
 This expands the view and you will see a clickable “Add destination settings …” line and a BC7 pre-compressed destination sample Ruby_1<br>
 [[assets/ruby_1view.jpg]]
 
-6. Click on Ruby_1, and notice that the Properties View changed (as shown below) to indicate what settings has been preset for Ruby_1
+6. Click on Ruby_1, and notice that the Properties View changed (as shown below) to indicate what settings has been preset for Ruby_1 <br>
 
 [[assets/compression_setting.jpg]]
 <br>
@@ -66,7 +66,7 @@ To see the Compression Ratio, click on RUby_1 again, this will update the Compre
 
 [[assets/compressonator_properties.jpg]]
 
-10. To see the resulting compressed image, single click on Ruby_1 and you will see the image as shown below.
+10. To see the resulting compressed image, single click on Ruby_1 and you will see the image as shown below. <br>
 
 [[assets/ruby_compress_win_view.jpg]]
 
@@ -89,7 +89,7 @@ At any time you can close various views by selecting the close button (on tabs o
 Click on Image View window tab titles or click on any image on Project Explorer.
 
 ### Delete or Remove Image(s)
-Select the image in Project Explorer and press DEL key. A message window will pop up as shown below. 
+Select the image in Project Explorer and press DEL key. A message window will pop up as shown below. <br>
 [[assets/del_remove_window.jpg]] <br>
 Remove	Will remove the selected items from the project explorer view, keeping the files on disk.<br>
 Delete	Will Remove and delete files on disk.<br>
@@ -98,7 +98,7 @@ Cancel	Will return you back to the application (similar applies when selecting t
 ### Closing and Saving the Project 
 Select File menu and then Exit or Click on the close button on the application window
 Since we have no changes to the settings or added any new images, the application will simply close when exit.
-If you made any changes to the sample project “BC7_Compression” the application will prompt to save the changes or discard them. When you select save the old settings for “BC7_Compression” will be overwritten.
+If you made any changes to the sample project “BC7_Compression” the application will prompt to save the changes or discard them. When you select save the old settings for “BC7_Compression” will be overwritten.<br>
 [[assets/save_view.jpg]]
 
 
