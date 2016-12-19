@@ -1,6 +1,6 @@
 # Compressonator API
 ### Compressonator provides simplified API for Application Integration
 
-[[assets/Compressonator_API.PNG]]
+[[assets/compressonator_SDKAPI.PNG]]
 
 Still under construction...
