@@ -76,12 +76,30 @@ To see the Compression Ratio, click on RUby_1 again, this will update the Compre
 <br>
 You will now see a comparison of the original image with the compressed image
 <br>
-[[assets\image_diff_view.jpg]]
+[[assets/image_diff_view.jpg]]
 
-12. In addition, you can run analysis on the images that show various statistics such as MSE, PSNR and Similarity Indices (SSIM) by selecting    
+12. In addition, you can run analysis on the images that show various statistics such as MSE, PSNR and Similarity Indices (SSIM) by selecting [[assets/difficon.png]]   
 When analysis process completed, the statistics result will be shown on the Properties View: 
+[[assets/analysis_properties.jpg]]   
 
+### Closing views
+At any time you can close various views by selecting the close button (on tabs or windows)
 
+### Changing views
+Click on Image View window tab titles or click on any image on Project Explorer.
+
+### Delete or Remove Image(s)
+Select the image in Project Explorer and press DEL key. A message window will pop up as shown below. 
+[[assets/del_remove_window.jpg]] <br>
+Remove	Will remove the selected items from the project explorer view, keeping the files on disk.<br>
+Delete	Will Remove and delete files on disk.<br>
+Cancel	Will return you back to the application (similar applies when selecting the red close button)<br>
+
+### Closing and Saving the Project 
+Select File menu and then Exit or Click on the close button on the application window
+Since we have no changes to the settings or added any new images, the application will simply close when exit.
+If you made any changes to the sample project “BC7_Compression” the application will prompt to save the changes or discard them. When you select save the old settings for “BC7_Compression” will be overwritten.
+[[assets/save_view.jpg]]
 
 
 
