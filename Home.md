@@ -41,8 +41,10 @@ MipMap views is not supported in GPU based decompression
 * Fixed missing decompressed image output to TGA file (replaced Qt plugins with Compressonator's own TGA plugin)
 
 ##Upcoming features for V2.5 release
-* Compute based compression
 * Improved BC6H Codec
-* Enhanced Data Transcoding
+* Enhanced HDR Data Transcoding
+* Saving MIP MAP Files
+* Saving Image Views
+
 
 
