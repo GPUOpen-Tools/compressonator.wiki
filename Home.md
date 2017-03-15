@@ -9,6 +9,13 @@ Welcome to the Compressonator wiki. You can find additional information in the s
 |  |   |   |   |
 | [[About Compressonator|About Compressonator]] | [[Getting started|Getting-Started]]     | [[Download|Download]] | [[Technical Documentation|Technical Documentation]]|
 
+Upcoming features for V2.5 release
+
+Improved BC6H Codec
+Enhanced HDR Data Transcoding
+Saving MIP MAP Files
+Saving Image Views
+
 ## Compressonator V2.4 features
 
 **Features**
@@ -40,11 +47,6 @@ MipMap views is not supported in GPU based decompression
 * Fixed ATC_RGB channel swizzle
 * Fixed missing decompressed image output to TGA file (replaced Qt plugins with Compressonator's own TGA plugin)
 
-## Upcoming features for V2.5 release
-* Improved BC6H Codec
-* Enhanced HDR Data Transcoding
-* Saving MIP MAP Files
-* Saving Image Views
 
 
 
