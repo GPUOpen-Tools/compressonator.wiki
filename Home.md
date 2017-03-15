@@ -11,10 +11,10 @@ Welcome to the Compressonator wiki. You can find additional information in the s
 
 ## Upcoming features for V2.5 release
 
-Improved BC6H Codec
-Enhanced HDR Data Transcoding
-Saving MIP MAP Files
-Saving Image Views
+* Improved BC6H Codec
+* Enhanced HDR Data Transcoding
+* Saving MIP MAP Files
+* Saving Image Views
 
 ## Compressonator V2.4 features
 
