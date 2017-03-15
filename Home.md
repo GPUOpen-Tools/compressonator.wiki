@@ -9,7 +9,7 @@ Welcome to the Compressonator wiki. You can find additional information in the s
 |  |   |   |   |
 | [[About Compressonator|About Compressonator]] | [[Getting started|Getting-Started]]     | [[Download|Download]] | [[Technical Documentation|Technical Documentation]]|
 
-Upcoming features for V2.5 release
+## Upcoming features for V2.5 release
 
 Improved BC6H Codec
 Enhanced HDR Data Transcoding
