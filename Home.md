@@ -9,12 +9,37 @@ Welcome to the Compressonator wiki. You can find additional information in the s
 |  |   |   |   |
 | [[About Compressonator|About Compressonator]] | [[Getting started|Getting-Started]]     | [[Download|Download]] | [[Technical Documentation|Technical Documentation]]|
 
-## Upcoming features for V2.5 release
+## Compressonator V2.5 features
+**BC6H Improvements**
 
-* Improved BC6H Codec
-* Enhanced HDR Data Transcoding
-* Saving MIP MAP Files
-* Saving Image Views
+* **Added HDR Support** 
+  * Added support for Channel Data formats Float32 (Float 128 bpp) and Float16 (Half 64 bpp)
+
+* **Added Signed Compression Support**
+  * Changed Dynamic Range for Quantization to (-1.0 .. 1.0) from (0.0 .. 1.0)
+
+* **Improved HDR light-map Compression**
+  * Increased Block Partition and developed new code for Quantization to improve quality
+
+* **Added New Algorithms for HDR Image**
+  * When encoding modes with low bits per channel a averaging algorithm is applied to avoid any
+ channel peaks that cause color artifacts due to quantization errors
+  * Remapping quantized End Points for all BC6H modes
+  * High resolution Float16 calculations of End Points
+
+**GUI Improvements**
+  * Added HDR image properties dialog for setting Exposure, Defog, Knee Low and Knee High values ([wiki page](https://github.com/GPUOpen-Tools/Compressonator/wiki/HDR-Properties-(Tone-Map)))
+  * Added HDR transcoding for image view ([wiki page](https://github.com/GPUOpen-Tools/Compressonator/wiki/HDR-Transcoding))
+  * Users can now save Image views to file ([wiki page](https://github.com/GPUOpen-Tools/Compressonator/wiki/Saving-an-image-view-to-file))
+  * Save mip map images to file ([wiki page](https://github.com/GPUOpen-Tools/Compressonator/wiki/Creating-and-Saving-MIP-MAP-images))
+  * Simplified compression steps for multiple image files using a single compression setting
+  * Support for BC6H and BC6H_SF 
+  * Support for RGBE format
+
+**Upgrade and Bug Fixes**
+  * Upgraded OpenEXR to v2.2.0 for EXR plugin support
+  * Fixed conversion from ARGB_32F EXR to ARGB_32F DDS file
+  * Removed VS2013 files
 
 ## Compressonator V2.4 features
 
