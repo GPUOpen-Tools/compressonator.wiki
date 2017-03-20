@@ -3,3 +3,7 @@ For these types of image, users can choose to apply tone-mapping by adjusting th
 The properties window is disabled (hidden) by default. It can be enabled and shown by choosing the “HDR Properties…” from the “View…” drop down list:
 
 [[assets/compressonator_hdr_dropdown.png]]
+
+After clicking on “HDR Properties…” the window below will pop up, showing the default values:
+
+[[assets/compressonator_hdr_prop.png]]
