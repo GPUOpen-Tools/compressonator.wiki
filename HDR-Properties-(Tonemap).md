@@ -9,5 +9,7 @@ After clicking on “HDR Properties…” the window below will pop up, showing 
 [[assets/compressonator_hdr_prop.png]]
 
 Exposure: control the exposure of the displayed image.  It lightens or darkens the displayed image, allowing user to reveal detail in the high or low end.
+
 Defog: remove "fog" from the image, defog value is subtracted from pixel values to compensate for fogging due to stray light. 
+
 Knee Low & Knee High: pixel values between kneeHigh and kneeLow set the white level of the displayed image, determining which value is mapped to the maximum intensity of the monitor 
