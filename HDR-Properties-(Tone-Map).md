@@ -13,5 +13,3 @@ Exposure: control the exposure of the displayed image.  It lightens or darkens t
 Defog: remove "fog" from the image, defog value is subtracted from pixel values to compensate for fogging due to stray light. 
 
 Knee Low & Knee High: pixel values between kneeHigh and kneeLow set the white level of the displayed image, determining which value is mapped to the maximum intensity of the monitor 
-
-#### HDR Transcoding 
