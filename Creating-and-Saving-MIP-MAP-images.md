@@ -7,3 +7,4 @@ The following example will illustrate the steps:
 **Load sample image Ruby.tga**
 
 [[assets/image2017-3-8 11-35-23.jpg]]
+
