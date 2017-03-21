@@ -14,5 +14,3 @@ Defog: remove "fog" from the image, defog value is subtracted from pixel values 
 
 Knee Low & Knee High: pixel values between kneeHigh and kneeLow set the white level of the displayed image, determining which value is mapped to the maximum intensity of the monitor 
 
-
-[![Analytics](https://ga-beacon.appspot.com/https://github.com/GPUOpen-Tools/Compressonator/wiki/HDR-Properties-%28Tone-Map%29)](https://github.com/igrigorik/ga-beacon)
