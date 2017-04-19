@@ -9,7 +9,7 @@ Welcome to the Compressonator wiki. You can find additional information in the s
 |  |   |   |   |
 | [[About Compressonator|About Compressonator]] | [[Getting started|Getting-Started]]     | [[Download|Download]] | [[Technical Documentation|Technical Documentation]]|
 
-## Compressonator V2.6 Pending Features
+## Compressonator V2.6 Upcoming Features
 * **Improved Image Diff**
   * Adding ability to compare any two image files either from project tree or external files [[Image Diff Analysis|Image Diff Analysis]]
 
