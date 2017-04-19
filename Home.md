@@ -9,6 +9,13 @@ Welcome to the Compressonator wiki. You can find additional information in the s
 |  |   |   |   |
 | [[About Compressonator|About Compressonator]] | [[Getting started|Getting-Started]]     | [[Download|Download]] | [[Technical Documentation|Technical Documentation]]|
 
+## Compressonator V2.6 Pending Features
+* **Improved Image Diff**
+  * Adding ability to compare any two image files either from project tree or external files [[Image Diff Analysis|Image Diff Analysis]]
+
+* **ASTC codec update**
+  * various improvements in code
+
 ## Compressonator V2.5 features
 **BC6H Improvements**
 
