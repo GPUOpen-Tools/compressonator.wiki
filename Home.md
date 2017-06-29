@@ -9,12 +9,23 @@ Welcome to the Compressonator wiki. You can find additional information in the s
 |  |   |   |   |
 | [[About Compressonator|About Compressonator]] | [[Getting started|Getting-Started]]     | [[Download|Download]] | [[Technical Documentation|Technical Documentation]]|
 
-## Compressonator V2.6 Upcoming Features
+## Compressonator V2.7 Upcomming Features
+
+* **Adaptive Channel Formatting**
+  * Image resampling for 8 bit channel to float 16 or float 32 bits per channel
+  * RGBE channel transcodes
+
+## Compressonator V2.6 features
 * **Improved Image Diff**
   * Adding ability to compare any two image files either from project tree or external files [[Image Diff Analysis|Image Diff Analysis]]
 
 * **ASTC codec update**
   * various improvements in code
+
+* **Adaptive Channel Formatting**
+  * Compress or Transcode LDR/HDR images into any 8 bit per channel compression codecs or images
+  * Compress or Transcode 8 bit per channel images to LDR/HDR images
+  * Options are provided to adjust the conversions as needed from channel defaults, such as Exposure, Knee, Defog, etc..
 
 ## Compressonator V2.5 features
 **BC6H Improvements**
