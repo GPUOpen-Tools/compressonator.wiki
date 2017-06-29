@@ -14,11 +14,17 @@ A "Destination Setting" dialog box will pop up as shown below:
 [[assets/image2017-6-29-hdrprop.png]]
 
 Notice that there are new "Input HDR image Properties" available in the destination setting dialog box, these properties setting only appear for the case of half/float input image being passed into a byte-based compress format, for example in this case it is an EXR input being processed with BC7 format. By default, the HDR properties for the input image is set at 0 (defog**), 0 (exposure**), 0 (knee low**), 5 (knee high**), 2.2 (gamma**), users can enter different inputs to these properties within the window.
+
 **Note that :
+
 Exposure: Controls the exposure of the input image. It lightens or darkens the displayed image, allowing user to reveal detail in the high or low end. (Range supported is -10 to 10)
+
 Defog: Remove "fog" from the input image, defog value is subtracted from pixel values to compensate for fogging due to stray light. (Range supported is 0 to 0.01)
+
 Knee Low & Knee High: Pixel values between kneeHigh and kneeLow set the white level of the input image, determining which value is mapped to the maximum intensity of the monitor (Knee low range is from -3.0 to 3.0 while knee high is from 3.5 to 7.5)
+
 Gamma: Value used for gamma correction on the pixels of the input image. (Range supported is in 1.0 to 2.6)
+
 The conversion from the 16 bits/32 bits per channel EXR image into 8 bits per channel data for BC7 process is done by:
 1. First substract the Defog value from the raw pixel value to remove the fogging effect (by default this is set to 0, no fog).
 2. Then multiply the pixel value with 2^(exposure + 2.47393)    to lightening or darkening the image with Exposure value.
