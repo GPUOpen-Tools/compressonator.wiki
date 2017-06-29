@@ -3,7 +3,8 @@ Conversion options are provided for processing a float (32 bits per channel) and
 For instance, BC7 (8 bits per channel codec) can process EXR or DDS float (32 bits per channel) and other half (16 bits per channel) type images.
 Various options are provided in the SDK, Command line and GUI Applications as described below.
 
-Option #1 Compressonator GUI app
+##Option #1 Compressonator GUI app
+
 On Compressonator GUI app, add a half/float type image file (e.g. Balls. exr file) to the Project tree view, then double click on "Add destination settings...",
 
 [[assets/image2017-6-29-compapp.png]]
@@ -28,11 +29,13 @@ The conversion from the 16 bits/32 bits per channel EXR image into 8 bits per ch
 7. Pass the clamped pixels values to 8 bits per channel codec for process.
 These steps are done according to the OpenEXR standard. Please refer to http://www.openexr.com/index.html for more information on how to display the raw data image in bytes. 
 
-Option #2 Compressonator cmdline app
+##Option #2 Compressonator cmdline app
+
 On compressonator command line, when users run BC7 command line on the EXR image (i.e. CompressonatorCLI.exe Balls.exr Balls_EXR_BC7_1.dds -fd BC7), default HDR setting will be used, The following optional commands can be used to adjust the desired HDR conversion properties as needed.
 CompressonatorCLI.exe Balls.exr Balls_EXR_BC7_2.dds -fd BC7 -InDefog <defog value> -InExposure <exposure> -InKneeLow <kneelow> -InKneeHigh <kneehigh> -Gamma <gamma>
 
-Option #3 Compressonator SDK
+##Option #3 Compressonator SDK
+
 For Compressonator SDK, the following parameter can be used to set the desired HDR properties (replace <..> with value desired) before calling the API CMP_ConvertTexture to pass the parameters down for compression.
 CompressOptions.fInputDefog      = <defog value>;
 CompressOptions.fInputExposure = <exposure value>; 
