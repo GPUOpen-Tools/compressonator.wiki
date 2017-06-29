@@ -1,6 +1,6 @@
 This new feature (in v2.6) provides the ability to adapt source channel formats to either compress or transcode into multiple destination codec formats that are not directly compatible with each other. It is in early development and currently allows users to compress  Float 16 or Float 32 channels image into any block compressed formats that are 8 bits wide per channel. Users can also decompressed or transcode images of 8 bits per channel to HDR formats, currently for this release no scaling or special filters are applied during the conversion to Float 16 or Float 32 formats.
 Conversion options are provided for processing a float (32 bits per channel) and half (16 bits per channel) to adjust the quality of the final image.
-For instance, BC7 (8 bits per channel codec) can process EXR or DDS float (32 bits per channel) and other half (16 bits per channel) type images.
+**For instance, BC7 (8 bits per channel codec) can process EXR or DDS float (32 bits per channel) and other half (16 bits per channel) type images.**
 Various options are provided in the SDK, Command line and GUI Applications as described below.
 
 ## Option #1 Compressonator GUI app
