@@ -17,7 +17,7 @@ Notice that there are new "Input HDR image Properties" available in the destinat
 
 **Note that :
 
-Exposure: Controls the exposure of the input image. It lightens or darkens the displayed image, allowing user to reveal detail in the high or low end. (Range supported is -10 to 10)
+<b>Exposure: Controls the exposure of the input image. It lightens or darkens the displayed image, allowing user to reveal detail in the high or low end. (Range supported is -10 to 10)
 
 Defog: Remove "fog" from the input image, defog value is subtracted from pixel values to compensate for fogging due to stray light. (Range supported is 0 to 0.01)
 
