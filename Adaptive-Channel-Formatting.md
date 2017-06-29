@@ -17,13 +17,13 @@ Notice that there are new "Input HDR image Properties" available in the destinat
 
 **Note that :
 
-<b>Exposure: Controls the exposure of the input image. It lightens or darkens the displayed image, allowing user to reveal detail in the high or low end. (Range supported is -10 to 10)
+**Exposure**: Controls the exposure of the input image. It lightens or darkens the displayed image, allowing user to reveal detail in the high or low end. (Range supported is -10 to 10)
 
-Defog: Remove "fog" from the input image, defog value is subtracted from pixel values to compensate for fogging due to stray light. (Range supported is 0 to 0.01)
+**Defog**: Remove "fog" from the input image, defog value is subtracted from pixel values to compensate for fogging due to stray light. (Range supported is 0 to 0.01)
 
-Knee Low & Knee High: Pixel values between kneeHigh and kneeLow set the white level of the input image, determining which value is mapped to the maximum intensity of the monitor (Knee low range is from -3.0 to 3.0 while knee high is from 3.5 to 7.5)
+**Knee Low & Knee High**: Pixel values between kneeHigh and kneeLow set the white level of the input image, determining which value is mapped to the maximum intensity of the monitor (Knee low range is from -3.0 to 3.0 while knee high is from 3.5 to 7.5)
 
-Gamma: Value used for gamma correction on the pixels of the input image. (Range supported is in 1.0 to 2.6)
+**Gamma**: Value used for gamma correction on the pixels of the input image. (Range supported is in 1.0 to 2.6)
 
 The conversion from the 16 bits/32 bits per channel EXR image into 8 bits per channel data for BC7 process is done by:
 1. First substract the Defog value from the raw pixel value to remove the fogging effect (by default this is set to 0, no fog).
