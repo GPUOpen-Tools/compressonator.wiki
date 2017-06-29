@@ -17,7 +17,8 @@ Welcome to the Compressonator wiki. You can find additional information in the s
 
 ## Compressonator V2.6 features
 * **Improved Image Diff**
-  * Adding ability to compare any two image files either from project tree or external files [[Image Diff Analysis|Image Diff Analysis]]
+  * Adding ability to compare any two image files either from project tree or external files
+[[Image Diff Analysis|Image Diff Analysis]]
 
 * **ASTC codec update**
   * various improvements in code
@@ -26,6 +27,7 @@ Welcome to the Compressonator wiki. You can find additional information in the s
   * Compress or Transcode LDR/HDR images into any 8 bit per channel compression codecs or images
   * Compress or Transcode 8 bit per channel images to LDR/HDR images
   * Options are provided to adjust the conversions as needed from channel defaults, such as Exposure, Knee, Defog, etc..
+[[Adaptive Channel Formatting|Adaptive Channel Formatting]]
 
 ## Compressonator V2.5 features
 **BC6H Improvements**
