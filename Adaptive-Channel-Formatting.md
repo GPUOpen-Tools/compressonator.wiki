@@ -38,13 +38,19 @@ These steps are done according to the OpenEXR standard. Please refer to http://w
 ## Option #2 Compressonator cmdline app
 
 On compressonator command line, when users run BC7 command line on the EXR image (i.e. CompressonatorCLI.exe Balls.exr Balls_EXR_BC7_1.dds -fd BC7), default HDR setting will be used, The following optional commands can be used to adjust the desired HDR conversion properties as needed.
-CompressonatorCLI.exe Balls.exr Balls_EXR_BC7_2.dds -fd BC7 -InDefog <defog value> -InExposure <exposure> -InKneeLow <kneelow> -InKneeHigh <kneehigh> -Gamma <gamma>
+CompressonatorCLI.exe Balls.exr Balls_EXR_BC7_2.dds -fd BC7 -InDefog <defog_value> -InExposure <exposure> -InKneeLow <kneelow> -InKneeHigh <kneehigh> -Gamma <gamma>
 
 ## Option #3 Compressonator SDK
 
 For Compressonator SDK, the following parameter can be used to set the desired HDR properties (replace <..> with value desired) before calling the API CMP_ConvertTexture to pass the parameters down for compression.
-CompressOptions.fInputDefog      = <defog value>;
-CompressOptions.fInputExposure = <exposure value>; 
-CompressOptions.fInputKneeLow = <kneelow value>; 
-CompressOptions.fInputKneeHigh = <kneehigh value>; 
-CompressOptions.fInputGamma    = <gamma value>;
+
+CompressOptions.fInputDefog      = <defog_value>;
+
+CompressOptions.fInputExposure = <exposure_value>; 
+
+CompressOptions.fInputKneeLow = <kneelow_value>; 
+
+CompressOptions.fInputKneeHigh = <kneehigh_value>; 
+
+CompressOptions.fInputGamma    = <gamma_value>;
+
