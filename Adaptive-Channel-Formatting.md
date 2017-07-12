@@ -38,7 +38,7 @@ These steps are done according to the OpenEXR standard. Please refer to http://w
 ## Option #2 Compressonator cmdline app
 
 On compressonator command line, when users run BC7 command line on the EXR image (i.e. CompressonatorCLI.exe Balls.exr Balls_EXR_BC7_1.dds -fd BC7), default HDR setting will be used, The following optional commands can be used to adjust the desired HDR conversion properties as needed.
-CompressonatorCLI.exe Balls.exr Balls_EXR_BC7_2.dds -fd BC7 -InDefog <defog_value> -InExposure <exposure> -InKneeLow <kneelow> -InKneeHigh <kneehigh> -Gamma <gamma>
+CompressonatorCLI.exe Balls.exr Balls_EXR_BC7_2.dds -fd BC7 -InDefog <defog_value> -InExposure <exposure_value> -InKneeLow <kneelow_value> -InKneeHigh <kneehigh_value> -Gamma <gamma_value>
 
 ## Option #3 Compressonator SDK
 
