@@ -11,9 +11,11 @@ Welcome to the Compressonator wiki. You can find additional information in the s
 
 ## Compressonator V2.7 Upcomming Features
 
-* **Adaptive Channel Formatting**
-  * Image resampling for 8 bit channel to float 16 or float 32 bits per channel
-  * RGBE channel transcodes
+* **Preview of 3D Model viewer and asset compression**
+  * Compare compressed models with original
+  * View 3D Models with DX12 using glTF file format
+  * Compress model images
+
 
 ## Compressonator V2.6 features
 * **Improved Image Diff**
