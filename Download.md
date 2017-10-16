@@ -1,4 +1,4 @@
-Current release is V2.5 
+Current release is V2.6 
 https://github.com/GPUOpen-Tools/Compressonator/releases
 
-previous release V2.4 also available at the same release page.
+previous releases are also available at the same release page.
