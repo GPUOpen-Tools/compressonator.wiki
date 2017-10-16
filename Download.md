@@ -1,12 +1,12 @@
-*Current release is V2.6.3359
+## Current release is V2.6.3359
 https://github.com/GPUOpen-Tools/Compressonator/releases
 
-*Compressonator V2.7 Upcomming Features
+## Compressonator V2.7 Upcomming Features
 
-Preview of 3D Model viewer and asset compression
+* Preview of 3D Model viewer and asset compression
   * Compare compressed models with original
   * View 3D Models with DX12 using glTF file format
   * Compress model images
-  * [3D Model Compression|3D Model Compression]
+  * [[3D Model Compression|3D Model Compression]]
 
-previous releases are also available at the same release page.
+## Previous releases are also available at the same release page.
