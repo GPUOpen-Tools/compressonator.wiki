@@ -7,7 +7,7 @@ Welcome to the Compressonator wiki. You can find additional information in the s
 | Overview            | Guides             | Releases         | Documentation              |
 |---------------------|---------------------------------|--------------------|--------------------------------------|
 |  |   |   |   |
-| [[About Compressonator|About Compressonator]] | [[Getting started|Getting-Started]]     | [[Download|Download]] | [[Technical Documentation|Technical Documentation]]|
+|[About compressonator](https://github.com/GPUOpen-Tools/Compressonator/wiki/About-Compressonator)|[Getting Startd](https://github.com/GPUOpen-Tools/Compressonator/wiki/Getting-Started)|[Download](https://github.com/GPUOpen-Tools/Compressonator/wiki/Download)|[Technical Documentation](https://github.com/GPUOpen-Tools/Compressonator/wiki/Technical-Documentation)|
 
 ## Compressonator V2.7 Upcomming Features
 
