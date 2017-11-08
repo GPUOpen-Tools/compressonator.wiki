@@ -2,6 +2,7 @@
 https://github.com/GPUOpen-Tools/Compressonator/releases
 
 ## Compressonator V2.7 Upcomming Features
+* Added Linux and Mac build support
 
 * Preview of 3D Model viewer and asset compression
   * Compare compressed models with original
