@@ -4,7 +4,7 @@ https://github.com/GPUOpen-Tools/Compressonator/releases
 ## Compressonator V2.7 Upcomming Features
 * Added Linux and Mac build support
 
-* Preview of 3D Model viewer and asset compression
+* Preview version of 3D Model viewer and asset compression features 
   * Compare compressed models with original
   * View 3D Models with DX12 using glTF file format
   * Compress model images
