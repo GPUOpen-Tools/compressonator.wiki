@@ -11,6 +11,7 @@ Welcome to the Compressonator wiki. You can find additional information in the s
 
 ## Compressonator V2.7 Upcomming Features
 
+* **Linux support on SDK and Command line tools**
 * **Preview of 3D Model viewer and asset compression**
   * Compare compressed models with original
   * View 3D Models with DX12 using glTF file format
