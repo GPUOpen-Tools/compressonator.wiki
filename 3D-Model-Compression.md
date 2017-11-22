@@ -1,4 +1,11 @@
 ## 3D model glTF texture compression
+
+**Preview version**
+
+**Known issues and limitations
+  * glTF viewer requires DX12 feature level 12, support only Win10 RS2 or later, also Window SDK 10.0.15063.0 is recommended for VS2015.sln build.
+  * Some glTF view might appear zoom in or out. Please use the mouse wheel to zoom in/out for better view.
+
 Compressonator GUI application in V2.7 release supports glTF V2.0 file formats for viewing and processing. (Note: The CLI application does not support processing these files and will be updated in future revisions) 
 This features requires:
 **DX12 compatable hardware and drivers** and **Win10 RS2 or later**.
@@ -76,6 +83,3 @@ Once selected and after a few seconds of processing time. You will see the 3D Mo
 
 [[assets/diff3dmodel2.png]]
 
-**Known issues and limitations
-  * glTF viewer requires DX12 feature level 12, support only Win10 RS2 or later, also Window SDK 10.0.15063.0 is recommended for best functionality of the viewer.
-  * Some glTF view might appear zoom in or out. Please use the mouse wheel to zoom in/out for better view.
