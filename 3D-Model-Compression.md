@@ -17,7 +17,8 @@ You can check by running windows dxdiag.exe on your system and check that it mat
 
 [[assets/dxdiag.png]]
 
-To use this feature, 
+To use this feature use the following steps:
+
 **Step 1**: simply open a model with .gltf extension or drag and drop the file from a file explorer to the GUI Projects Tree view panel as shown below. The following steps is using the sample glTF file (SciFiHelmet.gltf) downloaded from https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0/SciFiHelmet
 
 [[assets/gltfs1.png]]
