@@ -9,7 +9,40 @@ Welcome to the Compressonator wiki. You can find additional information in the s
 |  |   |   |   |
 |[About compressonator](https://github.com/GPUOpen-Tools/Compressonator/wiki/About-Compressonator)|[Getting Startd](https://github.com/GPUOpen-Tools/Compressonator/wiki/Getting-Started)|[Download](https://github.com/GPUOpen-Tools/Compressonator/wiki/Download)|[Technical Documentation](https://github.com/GPUOpen-Tools/Compressonator/wiki/Technical-Documentation)|
 
-## Compressonator V2.7 Upcomming Features
+## Compressonator under Development
+
+* Improvements to existing Compression Codecs
+  * Fix for R & B channel swizzling
+
+* Model Mesh Optimization
+  * 3D triangle mesh optimization that improves on existing mesh preprocessing techniques
+    * Vertex cache optimization
+    * Overdraw optimization
+    * Vertex prefetch cache optimization
+  
+* 3D Model viewer features and modifications
+  * Fix for Aspect Ratio when scaling views
+  * Selectable 3D Model views with DX12, Vulkan and OpenGL
+  * Multi GPU Node usage stats
+  * Real time GPU profiler chart with Total GPU Time stats
+  * Animation (on/off)
+  * Glow
+  * Spot lighting 
+  * Shadow maps
+  * Selection of tone mapper ("Timothy", "DX11DSK", "Reinhard", "Uncharted2Tonemap")
+  * Exposure setting (0.0 to 1.0)
+  * iblFactor (0.0 to 2.0)
+  * Show Bounding Boxes
+  * Show Sky dome
+  * Wire mesh views
+ 
+* 3D Model Image Diff viewer 
+  * Selectable animation rates 
+  * Manual mode to flip views
+  * Option to enable or disable Textures rendering
+
+
+## Compressonator V2.7 Features
 
 * **Linux support on SDK and Command line tools**
 * **Preview of 3D Model viewer and asset compression**
